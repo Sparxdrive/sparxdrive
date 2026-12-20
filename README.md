@@ -1,16 +1,33 @@
-## Hi there 👋
+# Software Development
 
-<!--
-**Sparxdrive/sparxdrive** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Exploring software development through practical work, experimentation, and continuous learning.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Areas of Interest
+
+- Software Development
+- Software Testing & Quality Assurance
+- Test Automation
+- Python & SQL
+- Systems, Linux & Cloud Technologies
+- Artificial Intelligence
+
+## Current Focus
+
+Building practical skills through exercises, technical documentation, and independent projects.
+
+## Projects
+
+A selection of experiments, learning projects, and technical work will be documented here as they develop.
+
+## Technical Approach
+
+- Learn by building and testing.
+- Document relevant findings.
+- Prioritize clarity, reliability, and maintainability.
+- Explore technologies with curiosity and critical thinking.
+
+---
+
+<sub>Learning, experimenting, and building one step at a time.</sub>
